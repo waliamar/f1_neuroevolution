@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.vscode/browse.vc.db*
+logs/
+*.egg-info/
+dist/
+build/
+.env
+generate_charts.py
+docs/
+CLAUDE.md
+sketch.js
+.vscode
+.sixth
+.claude
